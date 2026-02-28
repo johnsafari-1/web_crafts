@@ -1,0 +1,19 @@
+body{
+    background-image:url("imageone.jpg");
+}
+#area{
+margin-left:auto;
+margin-right:auto;
+width:30%;
+text-align:center;
+box-shadow:o 4px 10px 0 rgb(0,0,0);
+padding:15px;
+margin-top:5%;
+}
+#profile_img{
+    width:150px;
+    height:150px;
+    border:2px solid #7699ad;
+    border-radius:50%;
+    padding:10px;
+}

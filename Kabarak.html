@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kabarak University</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 5% 10%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('imageone.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            color: #333;
+        }
+
+        .content-card {
+            background: rgba(255, 255, 255, 0.92);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #660002;
+            border-bottom: solid 4px #100507;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #660002;
+            border-left: 5px solid #660002;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+
+        .location-text {
+            font-family: Verdana, sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #660002;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        form {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input[type="email"], input[type="text"], textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; 
+        }
+
+        input[type="submit"] {
+            background-color: #660002;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #8b0000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content-card">
+    <h1>KABARAK UNIVERSITY</h1>
+
+    <section>
+        <h2>ABOUT</h2>
+        <h3>History</h3>
+        <p>Kabarak University is a <strong>Christian-based private university</strong> located in Kabarak, Kenya. It was established in 2006 and has since grown to become one of the leading institutions of higher learning in the country.Kabarak University was established by the second President of Kenya, H.E. Daniel Toroitich Arap Moi, This resulted from his visionary idea of setting up a Christian University that would meet the demand for higher education in Kenya and offer quality education based on strong moral principles.</p>
+        
+        <h3>Location</h3>
+        <p class="location-text">
+            Kabarak University is located in Kabarak, a town in the Rift Valley Province in Kenya. 
+            The campus is known for its scenic <i>beauty</i> and <i>peaceful</i> environment.
+        </p>
+    </section>
+
+    <section>
+        <h2>ACADEMIC PROGRAMS</h2>
+        <p>Academic programs are spread across the following <u>seven schools</u>:</p>
+        <ol>
+            <li>School of Science Technology And Engineering</li>
+            <li>School of Education Humanities And Social Sciences</li>
+            <li>School of Law</li>
+            <li>School of Pharmacy</li>
+            <li>School of Music and Media</li>
+            <li>School of Medicine and Health Science</li>
+            <li>School of Business and Economics</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2 style="font-style: oblique;">ACCOMMODATION</h2>
+        <table> 
+            <thead>
+                <tr>
+                    <th>Hostels</th>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Population</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="4"><strong>Men's Hostels</strong></td>
+                    <td>1</td>
+                    <td style="background-color:#ffcccc;">Elementaita</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td style="background-color:#333; color:white;">Baringo</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td style="background-color:#a31212; color:rgb(27, 194, 46);">Turkana</td>
+                    <td>200</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Bogoria</td>
+                    <td>200</td>
+                </tr>
+                <tr>
+                    <td rowspan="5"><strong>Ladies' Hostels</strong></td>
+                    <td>1</td>
+                    <td style="background-color:#d3ccff;">Katon</td>
+                    <td>130</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Lenah Moi</td>
+                    <td>130</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Sote A</td>
+                    <td>130</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Sote B</td>
+                    <td>130</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Central</td>
+                    <td>130</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>CONTACT US</h2>
+        <form>
+            <h3>Send us a message</h3>
+            <hr>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="yourname@example.com" required>
+
+            <label for="phone">Phone No:</label>
+            <input type="text" id="phone" name="phone" placeholder="+254..." required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="How can we help you?"></textarea>
+
+            <input type="submit" value="Send Message">
+        </form>
+    </section>
+
+    <section>
+        <h3>Games</h3>
+        <p>Football, Basketball, Rugby, and more.</p>
+        <h3>Clubs and Associations</h3>
+        <p>Christian Union, IEEE, Drama Club, etc.</p>
+    </section>
+</div>
+
+</body>
+</html>
